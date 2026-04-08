@@ -1,0 +1,37 @@
+@import 'tailwindcss';
+
+/* ================== 디자인 시스템 스타일 ================== */
+@import '../styles/theme.css';
+@import '../styles/base.css';
+@import '../styles/utilities.css';
+@import '../styles/layout.css';
+
+/* ================== Base 레이어 ================== */
+
+@layer base {
+  body {
+    color: var(--foreground); /* #1F1F22 */
+    background-color: var(--background); /* #FFFFFF */
+  }
+}
+
+/* ================== Animations ================== */
+@keyframes pulse {
+  0%,
+  100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.5;
+  }
+}
+
+.animate-pulse {
+  animation: pulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}
+/* ================== swiper ================== */
+.swiper-button-prev,
+.swiper-button-next,
+.swipper-wrap .swipper-left.swiper-button-disabled {
+  display: none !important;
+}
